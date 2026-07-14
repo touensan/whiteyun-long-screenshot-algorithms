@@ -2,6 +2,8 @@
 
 This is a standalone research and collaboration repository, separate from the Android app. It describes how to turn a sequence of scrolling screenshots into one trustworthy long image, with replaceable modules and reproducible measurements.
 
+The solution is continuously maintained and has been iterated through extensive Android long-screenshot practice. It works in most ordinary continuous-scroll cases, while animated, periodic, or low-texture content remains explicitly reviewable when confidence is insufficient.
+
 The Android implementation lives in [`touensan/whiteyun-screenshot`](https://github.com/touensan/whiteyun-screenshot). This repository focuses on the solution: overlap search, repeated-content disambiguation, safe seams, streaming output, and failure handling.
 
 Other languages: [中文](README.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [Bahasa Indonesia](README.id.md)
@@ -13,6 +15,8 @@ Other languages: [中文](README.md) · [日本語](README.ja.md) · [한국어]
 The pipeline detects stable system edges, searches overlap candidates at coarse and dense resolutions, scores visual agreement and block consensus, uses a short trajectory prior to resolve repeated tiles, selects a viewport-safe seam, and writes the result through a verified temporary file.
 
 See [`docs/algorithm.md`](docs/algorithm.md) for formulas, pseudocode, calibration notes, and open research questions.
+
+Algorithm evolution is recorded in [`CHANGELOG.md`](CHANGELOG.md). These entries describe solution and experiment changes, not Android app release numbers.
 
 ## Current engineering observations
 
