@@ -1,7 +1,5 @@
 # 白云长截屏合并算法方案 | WhiteYun Long Screenshot Stitching Algorithms
 
-**[夸克网盘离线下载](https://pan.quark.cn/s/376c38e0f8ee)**　下载源码 ZIP 后解压，保留完整目录结构。 文件夹内附版本和 SHA-256 校验值。
-
 这是一个独立于 Android APP 的、长期维护的算法研究与协作仓库。目标是把“连续滚动截图如何可靠地合成一张长图”拆成可验证、可替换的模块，方便对计算机视觉、图像处理、OCR、GPU 和跨平台实现感兴趣的开发者参与。方案已在大量 Android 长截屏实践中持续迭代，在常见连续滚动页面上大多数情况下有效；遇到证据不足的页面会明确保留复核路径。
 
 白云截屏 APP 的实现位于 [`touensan/whiteyun-screenshot`](https://github.com/touensan/whiteyun-screenshot)；本仓库只讨论方案、实验、接口和可复现的思路。
@@ -57,6 +55,8 @@ flowchart LR
 完整的公式、伪代码、参数解释和升级方向见 [`docs/algorithm.md`](docs/algorithm.md)。
 
 ## 可复现实验摘要
+
+[从 GitHub 下载源码 ZIP](https://github.com/touensan/whiteyun-long-screenshot-algorithms/archive/refs/heads/main.zip)。如果在中国大陆访问 GitHub 时下载缓慢或连接不稳定，可改用[夸克网盘备用下载](https://pan.quark.cn/s/376c38e0f8ee)。
 
 这些数字是 Android 截图上的工程验证，不是跨设备的学术基准：
 
