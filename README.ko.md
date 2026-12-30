@@ -13,3 +13,12 @@
 반복 카드·채팅, 낮은 텍스처, 가변 스크롤에 대한 개선을 환영합니다. 광류, 위상 상관, OCR, Top-K/Viterbi, GPU·WebAssembly 구현과 번역도 좋습니다. 실제 개인정보가 있는 캡처 대신 합성 또는 비식별 데이터를 사용해 주세요.
 
 언어: [中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [Bahasa Indonesia](README.id.md)
+
+피드백 · [wsygxb@qq.com](mailto:wsygxb@qq.com)
+
+<details>
+<summary>WeChat</summary>
+
+<img src="docs/contact/wechat-feedback.jpg" width="240" alt="WeChat QR 코드">
+
+</details>

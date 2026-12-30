@@ -13,3 +13,12 @@ Die Pipeline erkennt stabile Ränder, sucht Überlappungen von grob bis pixelgen
 Beiträge zu Phasenkorrelation, optischem Fluss, OCR, Top-K/Viterbi, GPU/WebAssembly und Übersetzungen sind willkommen. Bitte nur synthetische oder anonymisierte Bilder verwenden.
 
 Weitere Sprachen: [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [Bahasa Indonesia](README.id.md)
+
+Feedback · [wsygxb@qq.com](mailto:wsygxb@qq.com)
+
+<details>
+<summary>WeChat</summary>
+
+<img src="docs/contact/wechat-feedback.jpg" width="240" alt="WeChat-QR-Code">
+
+</details>

@@ -13,3 +13,12 @@ El flujo detecta bordes fijos, busca solapes desde una escala gruesa hasta 1 pí
 Se aceptan comparaciones con correlación de fase, flujo óptico, OCR, rutas Top-K/Viterbi, GPU/WebAssembly y nuevas traducciones. Usa imágenes sintéticas o anonimizadas; no subas chats ni notificaciones reales.
 
 Más idiomas: [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [Bahasa Indonesia](README.id.md)
+
+Comentarios · [wsygxb@qq.com](mailto:wsygxb@qq.com)
+
+<details>
+<summary>WeChat</summary>
+
+<img src="docs/contact/wechat-feedback.jpg" width="240" alt="Código QR de WeChat">
+
+</details>

@@ -34,3 +34,12 @@ These are Android engineering measurements, not universal benchmarks. Device sca
 Phase correlation, optical flow, feature matching, Top-K/Viterbi paths, OCR-aware seams, confidence calibration, synthetic periodic-content datasets, OpenCV/Rust/WebAssembly/GPU ports, and translations are all welcome. Please use synthetic or redacted frames; never upload private chats or notifications.
 
 Read [`CONTRIBUTING.md`](CONTRIBUTING.md) before opening an issue or pull request.
+
+Feedback · [wsygxb@qq.com](mailto:wsygxb@qq.com)
+
+<details>
+<summary>WeChat</summary>
+
+<img src="docs/contact/wechat-feedback.jpg" width="240" alt="WeChat QR code">
+
+</details>

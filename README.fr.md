@@ -13,3 +13,12 @@ Le pipeline détecte les bords fixes, recherche le recouvrement du grossier au p
 Les expériences de corrélation de phase, flux optique, OCR, chemins Top-K/Viterbi, GPU/WebAssembly et les traductions sont les bienvenues. Utilisez des images synthétiques ou anonymisées, jamais des conversations privées.
 
 Autres langues : [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [Bahasa Indonesia](README.id.md)
+
+Vos retours · [wsygxb@qq.com](mailto:wsygxb@qq.com)
+
+<details>
+<summary>WeChat</summary>
+
+<img src="docs/contact/wechat-feedback.jpg" width="240" alt="Code QR WeChat">
+
+</details>

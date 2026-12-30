@@ -85,3 +85,12 @@ flowchart LR
 ## 许可证与范围
 
 文档、伪代码和示例采用 MIT License。仓库不承诺任何特定设备或页面一定能自动拼接；可靠的产品行为应包括可解释的失败状态和人工复核路径。
+
+问题反馈：[wsygxb@qq.com](mailto:wsygxb@qq.com)
+
+<details>
+<summary>微信</summary>
+
+<img src="docs/contact/wechat-feedback.jpg" width="240" alt="微信二维码">
+
+</details>

@@ -13,3 +13,12 @@
 周期的なチャットタイル、固定ヘッダー、低テクスチャ画面などの失敗例と、新しい光フロー、位相相関、OCR、Top-K/Viterbi の提案を歓迎します。個人情報を含むスクリーンショットは投稿せず、合成画像または匿名化した指標を使ってください。
 
 他の言語：[中文](README.md) · [English](README.en.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [Bahasa Indonesia](README.id.md)
+
+フィードバック：[wsygxb@qq.com](mailto:wsygxb@qq.com)
+
+<details>
+<summary>WeChat</summary>
+
+<img src="docs/contact/wechat-feedback.jpg" width="240" alt="WeChat の QR コード">
+
+</details>

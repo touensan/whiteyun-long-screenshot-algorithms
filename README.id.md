@@ -13,3 +13,12 @@ Pipeline mendeteksi tepi sistem yang stabil, mencari overlap dari kasar hingga 1
 Kami menerima eksperimen phase correlation, optical flow, OCR, Top-K/Viterbi, GPU/WebAssembly, serta terjemahan baru. Gunakan gambar sintetis atau yang sudah dianonimkan; jangan unggah percakapan pribadi.
 
 Bahasa lain: [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md) · [العربية](README.ar.md)
+
+Masukan · [wsygxb@qq.com](mailto:wsygxb@qq.com)
+
+<details>
+<summary>WeChat</summary>
+
+<img src="docs/contact/wechat-feedback.jpg" width="240" alt="Kode QR WeChat">
+
+</details>

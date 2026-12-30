@@ -13,3 +13,12 @@
 Приветствуются эксперименты с фазовой корреляцией, оптическим потоком, OCR, Top-K/Viterbi, GPU/WebAssembly и переводы. Используйте синтетические или обезличенные кадры, а не личные переписки.
 
 Другие языки: [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Bahasa Indonesia](README.id.md)
+
+Обратная связь · [wsygxb@qq.com](mailto:wsygxb@qq.com)
+
+<details>
+<summary>WeChat</summary>
+
+<img src="docs/contact/wechat-feedback.jpg" width="240" alt="QR-код WeChat">
+
+</details>
